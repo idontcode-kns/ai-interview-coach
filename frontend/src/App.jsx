@@ -20,8 +20,13 @@ export default function App() {
   async function handleStartQuestion() {
     setFeedback(null);
     setStatus("idle");
-    const { session_id } = await createSession(questionPrompt);
-    setSessionId(session_id);
+    try {
+      const { session_id } = await createSession(questionPrompt);
+      setSessionId(session_id);
+    } catch (e) {
+      setErrorMsg(e.message);
+      setStatus("error");
+    }
   }
 
   async function handleRecordingComplete(blob) {
