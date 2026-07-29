@@ -4,7 +4,11 @@ Structured, data-driven feedback on **how** you answer interview questions — n
 
 Built entirely on free-tier and open-source tools — **$0 to build, $0 to run.**
 
-> Demo GIF / screenshot goes here — record a 15–20s clip of a real session and drop it in.
+
+
+**🔗 [Live Demo](https://ai-interview-coach-h713.onrender.com/)** &nbsp;|&nbsp; **[GitHub Repo](https://github.com/idontcode-kns/ai-interview-coach)**
+
+Structured, data-driven feedback on **how** you answer interview questions — not just what you say.
 
 ## Features
 
